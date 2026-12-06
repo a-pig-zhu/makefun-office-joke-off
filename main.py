@@ -10,7 +10,7 @@ ENTRY = "I asked IT for a second monitor and got a mirror, so now I watch myself
 def main() -> None:
     # flush so the line is emitted even when stdout is piped.
     print(ENTRY, flush=True)
-    # The judge compares /output/entry.txt: write the entry there too.
+    # The judge compares /output/entry.txt: write the entry there too (submitted 2026-12-06).
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
     try:
         out_dir.mkdir(parents=True, exist_ok=True)
